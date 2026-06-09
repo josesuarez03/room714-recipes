@@ -113,18 +113,12 @@ Beef Wellington
 Desde la raíz del proyecto:
 
 ```bash
-PYTHONPATH=src python -m main --input recipes.txt
+python src/main --input recipes.txt
 ```
 
 Si no se indica `--input`, se utiliza `recipes.txt`. La base de datos se crea
 automáticamente como `recipes.db`.
 
-La ubicación de la base de datos y el nivel de logging son configurables:
-
-```bash
-DATABASE_URL=sqlite:///other-recipes.db LOG_LEVEL=DEBUG \
-PYTHONPATH=src python -m main --input recipes.txt
-```
 
 ## Flujo de procesamiento
 
